@@ -1,2 +1,2 @@
 # akhil-shaik
-This is my first Gitb Repository.
+This is my first Githubs Repository
